@@ -1,0 +1,13 @@
+k,mode,solved,used,trials,undos,cuts,us
+3,Fixed,False,0,225,225,0,377.215
+3,MRV,False,0,15,15,0,109.13
+3,MRV + degree,False,0,15,15,0,150.3
+3,MRV + degree + FC,False,0,15,15,6,115.645
+4,Fixed,True,4,13,0,0,20.765
+4,MRV,True,4,13,0,0,65.84
+4,MRV + degree,True,4,13,0,0,87.195
+4,MRV + degree + FC,True,4,13,0,0,92.025
+5,Fixed,True,4,13,0,0,20.53
+5,MRV,True,4,13,0,0,67.53
+5,MRV + degree,True,4,13,0,0,88.285
+5,MRV + degree + FC,True,4,13,0,0,94.37

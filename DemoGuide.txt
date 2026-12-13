@@ -1,0 +1,82 @@
+CODE DEMONSTRATION GUIDE
+
+The MP4 is a narrated replay of the computed decisions. To demonstrate live,
+open the notebook in a fresh session, run the cells and expand the outputs.
+Keep the results folder visible. The prompts below refer to notebook sections.
+
+00:00   Start with the saved maze
+Open generate and show saved_maze.txt. Values 2 and 3 mark S and G.
+
+Run search lab dot P Y, or choose Run All in the notebook. The program saves
+a ten by twelve grid, reloads it, and checks that both files match. Seed nine
+places twelve walls.
+
+00:14   Breadth first search
+Show the BFS panel and identify the queue operation popleft.
+
+Breadth first search removes the oldest cell first. Watch the pale green area
+spread in layers. It expands one hundred and seven cells before reaching the
+goal. The route takes eighteen steps.
+
+00:29   Depth first search
+Trace the winding DFS path. Show how pop selects the newest item.
+
+A stack reverses the priority. Depth first search expands fewer cells, but
+the route winds around the board for sixty two steps. Less computation here
+means a much longer journey.
+
+00:43   A* and Manhattan distance
+Point out the wall pair beside G and the heap tuple in push.
+
+A star adds the distance already travelled to a lower bound on the remaining
+distance. When estimates tie, it prefers the cell closer to the goal. The
+walls above and left of the goal force a detour.
+
+00:57   The cost of a tie
+Compare A* with A* FIFO in the expansion chart and show the oracle.
+
+The two versions of A star use the same estimate. Changing only the tie rule
+raises the median from seventeen to sixty six expansions. Both match the
+independent shortest distance on all one hundred mazes.
+
+01:12   An unreachable goal
+Show the blocked board assertions in main.
+
+Here the program blocks all four entrances to the goal. Each search must
+exhaust its options and return an empty path. This check runs separately from
+the main sample.
+
+01:25   From borders to constraints
+Open colour, then show the region selection key and the forward check.
+
+Now each region has a choice of colours. The solver selects a region with the
+fewest legal choices, breaking ties by the number of unassigned neighbours.
+Forward checking removes that colour from neighbouring domains.
+
+01:40   Why three colours fail
+Show k=3 in colouring.csv and locate the four mutually adjacent regions.
+
+Brazil, Argentina, and Bolivia take three different colours. Paraguay touches
+all three, leaving no legal choice. The solver undoes the assignments and
+tries every remaining branch. All six orders of these colours fail.
+
+01:57   Four colours solve the map
+Look up the four assignments in the legend and demonstrate one border check.
+
+With a fourth colour, Paraguay can take the remaining value. The solver
+completes the map in thirteen assignments, with no reversals. All twenty five
+shared borders pass the check.
+
+02:10   What changes with five colours
+Compare map4.png and map5.png and the relevant rows in assignments.csv.
+
+Five colours are available, but the solver still uses only four. On this map
+the simplest ordering is fastest when a solution exists. On the impossible
+case, choosing the most restricted region saves two hundred and ten trials.
+
+02:27   Reproduce the results
+Show the final checks and try seed 72 in the notebook exploration cell.
+
+The results folder contains the saved grid, the figures and the tables.
+Compare the path lengths and assignment counts when rerunning the code. The
+timing measurements will vary across machines.
