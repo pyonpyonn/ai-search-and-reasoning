@@ -1,0 +1,165 @@
+1
+00:00:00,000 --> 00:00:02,800
+We're going to solve this
+maze three different ways.
+
+2
+00:00:02,800 --> 00:00:06,400
+Hit Run All in the notebook,
+and you'll get this same grid.
+
+3
+00:00:06,400 --> 00:00:09,700
+Twelve walls, one start, and one goal.
+
+4
+00:00:09,700 --> 00:00:12,500
+Watch the green cells
+spread out in layers.
+
+5
+00:00:12,500 --> 00:00:14,400
+That's breadth first search.
+
+6
+00:00:14,400 --> 00:00:17,800
+It explores a hundred and seven
+cells to find the shortest route.
+
+7
+00:00:17,800 --> 00:00:19,400
+Eighteen steps.
+
+8
+00:00:19,400 --> 00:00:22,100
+Now watch what happens
+with depth first search.
+
+9
+00:00:22,100 --> 00:00:25,600
+It explores fewer cells,
+but look at the route it takes.
+
+10
+00:00:25,600 --> 00:00:29,300
+Sixty-two steps, on exactly the same maze.
+
+11
+00:00:29,300 --> 00:00:33,800
+A* uses the distance so far,
+plus an estimate of what's left.
+
+12
+00:00:33,800 --> 00:00:35,800
+See those two walls next to the goal?
+
+13
+00:00:35,800 --> 00:00:40,400
+They force a detour, but A* still
+gets there in eighteen steps.
+
+14
+00:00:40,400 --> 00:00:42,000
+Here's the interesting part.
+
+15
+00:00:42,000 --> 00:00:47,400
+Across a hundred mazes, both versions of
+A* found the shortest path every time.
+
+16
+00:00:47,400 --> 00:00:50,000
+Just changing how they break ties
+
+17
+00:00:50,000 --> 00:00:53,300
+took the median from seventeen
+expansions to sixty-six.
+
+18
+00:00:53,300 --> 00:00:55,300
+What if there's no way through?
+
+19
+00:00:55,300 --> 00:00:57,600
+Let's block every entrance to the goal.
+
+20
+00:00:57,600 --> 00:01:02,500
+All four searches come back with an
+empty path, exactly as we'd expect.
+
+21
+00:01:02,500 --> 00:01:05,500
+For the second problem,
+we're colouring South America.
+
+22
+00:01:05,500 --> 00:01:07,400
+Neighbours can't share a colour.
+
+23
+00:01:07,400 --> 00:01:12,500
+The solver starts where it has the fewest
+options, then updates the choices next door.
+
+24
+00:01:12,500 --> 00:01:13,800
+Look at Paraguay.
+
+25
+00:01:13,800 --> 00:01:19,100
+It borders Brazil, Argentina and Bolivia, and
+those three already need different colours.
+
+26
+00:01:19,100 --> 00:01:20,500
+Try swapping them around.
+
+27
+00:01:20,500 --> 00:01:23,000
+Paraguay still has nowhere to go.
+
+28
+00:01:23,000 --> 00:01:26,800
+Give Paraguay a fourth colour
+and it all falls into place.
+
+29
+00:01:26,800 --> 00:01:31,000
+Thirteen regions, twenty-five
+shared borders, and no conflicts.
+
+30
+00:01:31,000 --> 00:01:34,300
+The solver didn't have
+to undo a single choice.
+
+31
+00:01:34,300 --> 00:01:37,900
+Even with five colours available,
+it only uses four.
+
+32
+00:01:37,900 --> 00:01:41,800
+And when three colours fail,
+picking the most restricted region first
+
+33
+00:01:41,800 --> 00:01:46,200
+cuts the search from two hundred and
+twenty-five attempts to just fifteen.
+
+34
+00:01:46,200 --> 00:01:49,700
+You'll find the maps, paths
+and data in the results folder.
+
+35
+00:01:49,700 --> 00:01:51,800
+Run it again and compare the counts.
+
+36
+00:01:51,800 --> 00:01:55,000
+They should match,
+even if the timings change.

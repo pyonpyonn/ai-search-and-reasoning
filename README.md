@@ -1,8 +1,10 @@
 # AI Search and Reasoning
 
-[Read the report](SearchReport.pdf) · [Open the notebook](SearchLab.ipynb) · [Watch the demo](SearchDemo.mp4) · [Download the original project ZIP](SearchProject.zip)
+[Read the report](SearchReport.pdf) · [Open the notebook](SearchLab.ipynb) · [Watch the demo](SearchDemo.mp4) · [Download the project ZIP](SearchProject.zip)
 
 How much work can a search algorithm avoid while still finding the shortest route? This project compares four search strategies on 100 mazes, finds the minimum number of colours for a South American map, and examines how NASA’s Perseverance rover chose routes through the Snowdrift Peak boulder field.
+
+The [1 min 55 sec demo](SearchDemo.mp4) uses the Mike Mills – Natural Conversations voice from ElevenLabs (Eleven v4). Captions are visible throughout. The [demo guide](DemoGuide.txt) includes timestamps, a transcript and prompts for presenting the project live.
 
 ## Run in Google Colab
 
@@ -99,12 +101,12 @@ The last line should read `1000 additional seeds passed, excluded from reported 
 | --- | --- |
 | Python implementation and dependencies | [Program](search_lab.py) · [Requirements](requirements.txt) · [Extra checks](verify_extra.py) |
 | Notebook and written work | [Notebook](SearchLab.ipynb) · [PDF with code appendix](SearchReport.pdf) · [Editable Word report](SearchReport.docx) |
-| Demonstration | [MP4 with synthetic narration and captions](SearchDemo.mp4) · [Script and live demo prompts](DemoGuide.txt) |
+| Demonstration | [Video with ElevenLabs narration](SearchDemo.mp4) · [Timed captions](SearchDemo.srt) · [Transcript and live demo prompts](DemoGuide.txt) |
 | Example maze | [NumPy array](results/saved_maze.npy) · [Text grid](results/saved_maze.txt) |
 | Search results | [400 runs](results/mazes.csv) · [Route comparison](results/paths.png) · [Expansion distribution](results/expansions.png) |
 | Colouring results | [12 configurations](results/colouring.csv) · [Eight assignments](results/assignments.csv) · [Borders](results/borders.csv) |
 | Geographic figures | [Four colours available](results/map4.png) · [Five colours available](results/map5.png) |
-| Original package | [SearchProject.zip](SearchProject.zip) contains all 19 original files, including the earlier setup guide. |
+| Project archive | [SearchProject.zip](SearchProject.zip) includes the program, notebook, reference results, report, demo, captions and instructions. |
 
 The grid uses `0` for open space, `1` for walls, `2` for the start and `3` for the goal. The maze CSV counts moves and excludes the goal from expansions. In the colouring CSV, a trial assigns a legal value, an undo retracts it, and a cut means forward checking stopped a branch immediately. A failed run records zero colours used.
 
